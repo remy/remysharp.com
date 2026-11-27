@@ -66450,5 +66450,287 @@
       "wm-property": "like-of",
       "wm-private": false
     }
+  ],
+  "my-2027-web-platform-feature-ranking": [
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Ana Rodrigues",
+        "photo": "https://cdn.bsky.app/img/avatar/plain/did:plc:ywso5zb7zpnxtyk5hpqetiwh/bafkreibduilqav4hwe7peh6y4i7t73a2s7uwsyhxxtikxal2nniuz2ocfq",
+        "url": "https://bsky.app/profile/ohhelloana.blog"
+      },
+      "url": "https://bsky.app/profile/remysharp.com/post/3myz47r5uqs2j#liked_by_did:plc:ywso5zb7zpnxtyk5hpqetiwh",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-11-02T17:46:37Z",
+      "wm-id": 2046589,
+      "wm-source": "https://brid.gy/like/bluesky/did:plc:bgiuklsedj6jytu5w5stv7cn/at%253A%252F%252Fdid%253Aplc%253Abgiuklsedj6jytu5w5stv7cn%252Fapp.bsky.feed.post%252F3myz47r5uqs2j/did%253Aplc%253Aywso5zb7zpnxtyk5hpqetiwh",
+      "wm-target": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-protocol": "webmention",
+      "like-of": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Timo Tijhof",
+        "photo": "https://avatars.webmention.io/cdn.masto.host/c070ecc02a223955fa3835dc8508640b0a1a88223c2d963d599356c9f65c0916.jpg",
+        "url": "https://fosstodon.org/@krinkle"
+      },
+      "url": "https://front-end.social/@rem/117523837440467914#favorited-by-109293603037070680",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-10-31T11:19:33Z",
+      "wm-id": 2045690,
+      "wm-source": "https://brid.gy/like/mastodon/@rem@front-end.social/117523837440467914/109293603037070680",
+      "wm-target": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-protocol": "webmention",
+      "like-of": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Random Username",
+        "photo": "https://cdn.bsky.app/img/avatar/plain/did:plc:z35y36spdjcypagerqmji6ks/bafkreibzn7bofsxot24scmcogvrpeeyrbwzgrjxm2oid7sz6b7ldrer37e",
+        "url": "https://bsky.app/profile/v2loko7mn63auhyy.bsky.social"
+      },
+      "url": "https://bsky.app/profile/remysharp.com/post/3myz47r5uqs2j#liked_by_did:plc:z35y36spdjcypagerqmji6ks",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-10-29T23:03:18Z",
+      "wm-id": 2045227,
+      "wm-source": "https://brid.gy/like/bluesky/did:plc:bgiuklsedj6jytu5w5stv7cn/at%253A%252F%252Fdid%253Aplc%253Abgiuklsedj6jytu5w5stv7cn%252Fapp.bsky.feed.post%252F3myz47r5uqs2j/did%253Aplc%253Az35y36spdjcypagerqmji6ks",
+      "wm-target": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-protocol": "webmention",
+      "like-of": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Alex Russell",
+        "photo": "https://cdn.bsky.app/img/avatar/plain/did:plc:iagspo44enzkxp5y53cyfezm/bafkreiczpn6ws3t77xb2te2ptg5mcxs33mf6lsvnl7pyz6muu3lhk4udse",
+        "url": "https://bsky.app/profile/infrequently.org"
+      },
+      "url": "https://bsky.app/profile/remysharp.com/post/3myz47r5uqs2j#liked_by_did:plc:iagspo44enzkxp5y53cyfezm",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-10-29T20:37:22Z",
+      "wm-id": 2045168,
+      "wm-source": "https://brid.gy/like/bluesky/did:plc:bgiuklsedj6jytu5w5stv7cn/at%253A%252F%252Fdid%253Aplc%253Abgiuklsedj6jytu5w5stv7cn%252Fapp.bsky.feed.post%252F3myz47r5uqs2j/did%253Aplc%253Aiagspo44enzkxp5y53cyfezm",
+      "wm-target": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-protocol": "webmention",
+      "like-of": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Jake Archibald",
+        "photo": "https://cdn.bsky.app/img/avatar/plain/did:plc:l4m7ynxc47wzkgvlyyunx5n2/bafkreifbsxz4stfnpq6i5smnbhzoc65vpp6jdnj6qtcwqfxtvjcaog5s6y",
+        "url": "https://bsky.app/profile/jakearchibald.com"
+      },
+      "url": "https://bsky.app/profile/remysharp.com/post/3myz47r5uqs2j#liked_by_did:plc:l4m7ynxc47wzkgvlyyunx5n2",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-10-29T15:00:58Z",
+      "wm-id": 2044993,
+      "wm-source": "https://brid.gy/like/bluesky/did:plc:bgiuklsedj6jytu5w5stv7cn/at%253A%252F%252Fdid%253Aplc%253Abgiuklsedj6jytu5w5stv7cn%252Fapp.bsky.feed.post%252F3myz47r5uqs2j/did%253Aplc%253Al4m7ynxc47wzkgvlyyunx5n2",
+      "wm-target": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-protocol": "webmention",
+      "like-of": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "fry69",
+        "photo": "https://cdn.bsky.app/img/avatar/plain/did:web:fry69.dev/bafkreicxcocpyrg7bl4to3e6ncrizsove7lbi3swq3yhmn3x77h6ii3z2i",
+        "url": "https://bsky.app/profile/fry69.dev"
+      },
+      "url": "https://bsky.app/profile/remysharp.com/post/3myz47r5uqs2j#liked_by_did:web:fry69.dev",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-10-29T15:00:58Z",
+      "wm-id": 2044994,
+      "wm-source": "https://brid.gy/like/bluesky/did:plc:bgiuklsedj6jytu5w5stv7cn/at%253A%252F%252Fdid%253Aplc%253Abgiuklsedj6jytu5w5stv7cn%252Fapp.bsky.feed.post%252F3myz47r5uqs2j/did%253Aweb%253Afry69.dev",
+      "wm-target": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-protocol": "webmention",
+      "like-of": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Patrick Brosset",
+        "photo": "https://cdn.bsky.app/img/avatar/plain/did:plc:vcrxgrk7qttaunjut34oe5oq/bafkreicsgx4oaqbtatg44m557fqinh4zp2e4evaxpqm6rjg65o4vsawrnq",
+        "url": "https://bsky.app/profile/patrickbrosset.com"
+      },
+      "url": "https://bsky.app/profile/remysharp.com/post/3myz47r5uqs2j#liked_by_did:plc:vcrxgrk7qttaunjut34oe5oq",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-10-29T15:00:56Z",
+      "wm-id": 2044991,
+      "wm-source": "https://brid.gy/like/bluesky/did:plc:bgiuklsedj6jytu5w5stv7cn/at%253A%252F%252Fdid%253Aplc%253Abgiuklsedj6jytu5w5stv7cn%252Fapp.bsky.feed.post%252F3myz47r5uqs2j/did%253Aplc%253Avcrxgrk7qttaunjut34oe5oq",
+      "wm-target": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-protocol": "webmention",
+      "like-of": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vale",
+        "photo": "https://cdn.bsky.app/img/avatar/plain/did:plc:7qg6mz2xtzozxkgbcvf4pdnu/bafkreiav5vj6xi33c7pcr2wtl3bqxsynlgd7rwdpvetnik75nte4ms5xzy",
+        "url": "https://bsky.app/profile/vale.rocks"
+      },
+      "url": "https://bsky.app/profile/remysharp.com/post/3myz47r5uqs2j#liked_by_did:plc:7qg6mz2xtzozxkgbcvf4pdnu",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-10-29T15:00:56Z",
+      "wm-id": 2044992,
+      "wm-source": "https://brid.gy/like/bluesky/did:plc:bgiuklsedj6jytu5w5stv7cn/at%253A%252F%252Fdid%253Aplc%253Abgiuklsedj6jytu5w5stv7cn%252Fapp.bsky.feed.post%252F3myz47r5uqs2j/did%253Aplc%253A7qg6mz2xtzozxkgbcvf4pdnu",
+      "wm-target": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-protocol": "webmention",
+      "like-of": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "bkardell",
+        "photo": "https://avatars.webmention.io/cdn.masto.host/fd43ce6960d19c9dabe31d4098255af1d53660e076160440600dcf455587d345.jpg",
+        "url": "https://toot.cafe/@bkardell"
+      },
+      "url": "https://front-end.social/@rem/117523837440467914#favorited-by-109288468466191466",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-10-29T13:20:15Z",
+      "wm-id": 2044920,
+      "wm-source": "https://brid.gy/like/mastodon/@rem@front-end.social/117523837440467914/109288468466191466",
+      "wm-target": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-protocol": "webmention",
+      "like-of": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "mormund",
+        "photo": "https://avatars.webmention.io/cdn.masto.host/d6c5e46f43b4db00eb6c8471c1b92b536c16ffdefa40c8e688ed4b8c5c3f5169.png",
+        "url": "https://mastodon.social/@mormund"
+      },
+      "url": "https://front-end.social/@rem/117523837440467914#favorited-by-113329064673965633",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-10-29T13:20:15Z",
+      "wm-id": 2044921,
+      "wm-source": "https://brid.gy/like/mastodon/@rem@front-end.social/117523837440467914/113329064673965633",
+      "wm-target": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-protocol": "webmention",
+      "like-of": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Vale",
+        "photo": "https://avatars.webmention.io/cdn.masto.host/69e600ace15f7cb55f5c08c28dbff6eb6162fe63df619403440108c62d57010c.png",
+        "url": "https://fedi.vale.rocks/users/vale"
+      },
+      "url": "https://front-end.social/@rem/117523837440467914#favorited-by-111460277448308485",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-10-29T13:20:15Z",
+      "wm-id": 2044922,
+      "wm-source": "https://brid.gy/like/mastodon/@rem@front-end.social/117523837440467914/111460277448308485",
+      "wm-target": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-protocol": "webmention",
+      "like-of": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Nicolas Chevobbe",
+        "photo": "https://avatars.webmention.io/cdn.masto.host/f21cacdfdd3b7790a38f51aee1fce7c05d6d355c8ca697425f0bec56cb28f738.jpg",
+        "url": "https://mastodon.social/@nicolaschevobbe"
+      },
+      "url": "https://front-end.social/@rem/117523837440467914#favorited-by-113667912102581375",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-10-29T13:20:13Z",
+      "wm-id": 2044919,
+      "wm-source": "https://brid.gy/like/mastodon/@rem@front-end.social/117523837440467914/113667912102581375",
+      "wm-target": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-protocol": "webmention",
+      "like-of": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Johannes Odland",
+        "photo": "https://avatars.webmention.io/cdn.masto.host/2f5d1d80fc98d5ea834e385c6c83ce500bcae526b681c29342c946f4f208a017.jpg",
+        "url": "https://front-end.social/@johannes"
+      },
+      "url": "https://front-end.social/@rem/117523837440467914#favorited-by-109294229351968136",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-10-29T13:20:10Z",
+      "wm-id": 2044917,
+      "wm-source": "https://brid.gy/like/mastodon/@rem@front-end.social/117523837440467914/109294229351968136",
+      "wm-target": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-protocol": "webmention",
+      "like-of": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-property": "like-of",
+      "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Katie Fenn",
+        "photo": "https://avatars.webmention.io/cdn.masto.host/2a9040c329942fe3fd51717fca71f28635dc331d18fc0960369789bd2a78ac95.jpg",
+        "url": "https://front-end.social/@katiefenn"
+      },
+      "url": "https://front-end.social/@rem/117523837440467914#favorited-by-109338682378924967",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-10-29T13:20:10Z",
+      "wm-id": 2044918,
+      "wm-source": "https://brid.gy/like/mastodon/@rem@front-end.social/117523837440467914/109338682378924967",
+      "wm-target": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-protocol": "webmention",
+      "like-of": "https://remysharp.com/2026/10/29/my-2027-web-platform-feature-ranking",
+      "wm-property": "like-of",
+      "wm-private": false
+    }
   ]
 }
