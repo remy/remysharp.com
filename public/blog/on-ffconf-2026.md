@@ -9,9 +9,9 @@ tags:
 
 # On FFConf 2026
 
-It's been a week since the latest FFConf and I've been busy to the point that I've not had a huge amount of time to let it all sink in.
+It's been two weeks since the latest FFConf and I've been busy to the point that I've not had a huge amount of time to let it all sink in.
 
-At the after-party often people ask are we glad now it's all done, but there's always the last 5% to be done after the event - and it's all critical. Admittedly that split is more like 1:5 between me and Julie - Julie has some of the last payments to make (speakers) m, sorting out dates for 2027 and a number of other bits that I'm hidden from.
+At the after-party often people ask are we glad now it's all done, but there's always the last 5% to be done after the event - and it's all critical. Admittedly that split is more like 1:5 between me and Julie - Julie has some of the last payments to make (speakers), sorting out dates for 2027 and a number of other bits that I'm hidden from.
 
 Due to timing, it was also Julie's birthday on Wednesday and I returned to work on Thursday, so I can see why I've not had a huge amount of time to reflect.
 
