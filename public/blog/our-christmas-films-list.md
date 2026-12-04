@@ -196,12 +196,19 @@ In 2024 we actively decided to bring back films from previous viewing years wher
 * [Christmas with the Coopers (2015)](https://www.imdb.com/title/tt2279339/)
 * [The Holdovers (2023)](https://www.imdb.com/title/tt14849194/)
 * [Oh. What. Fun. (2025)](https://www.imdb.com/title/tt31998881/)
+* [Anna and the Apocalypse (2017)](https://www.imdb.com/title/tt6433880/)
 
-Note: we probably won't manage all 6 - so this is the initial list
+## 2026
+
+* [White Christmas (1954)](https://www.imdb.com/title/tt0047673/ "White Christmas (1954) - IMDb")
+* [Muppets Christmas Carol (1992)](https://www.imdb.com/title/tt0104940/ "The Muppet Christmas Carol (1992) - IMDb")\*
+* [The Man with the Bag (2026)](https://www.imdb.com/title/tt16995302)
+* [Tinsel Town (2025)](https://www.imdb.com/title/tt31308201/)
+
+I think we're missing a couple more for 2026, so I'll update after the fact.
 
 ## Future Potentials
 
-* [Anna and the Apocalypse (2017)](https://www.imdb.com/title/tt6433880/)
 * [El Camino Christmas (2017)](https://www.imdb.com/title/tt3255590/)
 * [Edward Scissorhands (1990)](https://www.imdb.com/title/tt0099487/)
 * [Little Women (1994)](https://www.imdb.com/title/tt0110367/)
@@ -216,7 +223,52 @@ Note: we probably won't manage all 6 - so this is the initial list
 * [Fatman (2020)](https://www.imdb.com/title/tt10310140/)
 * [Silent Night (2023)](https://www.imdb.com/title/tt15799866/)
 * [Tokyo Godfathers (2003)](https://www.imdb.com/title/tt0388473/)
-* I saw mummy kissing santa
-* Holiday Affair
+* [Holiday Affair (1949)](https://www.imdb.com/title/tt0041473/)
+
+### Family
+
+- [A Christmas Carol / Scrooge (1951)](https://www.imdb.com/title/tt0044008/) · 1h 26m · ★ 8.1
+- [Scrooge (1970)](https://www.imdb.com/title/tt0066344/) · 2h · ★ 7.5
+- [Rudolph the Red-Nosed Reindeer (1964)](https://www.imdb.com/title/tt0058536/) · 47m · ★ 8.0
+- [How the Grinch Stole Christmas! (1966)](https://www.imdb.com/title/tt0060345/) · 26m · ★ 8.3
+- [Frosty the Snowman (1969)](https://www.imdb.com/title/tt0064349/) · 25m · ★ 7.3
+- [The Year Without a Santa Claus (1974)](https://www.imdb.com/title/tt0072424/) · 51m · ★ 7.7
+- [Mickey's Christmas Carol (1983)](https://www.imdb.com/title/tt0085936/) · 26m · ★ 8.0
+- [The Night They Saved Christmas (1984)](https://www.imdb.com/title/tt0087797/) · 1h 32m · ★ 6.5
+- [Santa Claus: The Movie (1985)](https://www.imdb.com/title/tt0089961/) · 1h 47m · ★ 6.3
+- [A Muppet Family Christmas (1987)](https://www.imdb.com/title/tt0251282/) · 47m · ★ 8.1
+- [Olive, the Other Reindeer (1999)](https://www.imdb.com/title/tt0227173/) · 45m · ★ 7.1
+- [The Santa Clause 3: The Escape Clause (2006)](https://www.imdb.com/title/tt0452681/) · 1h 37m · ★ 4.9
+- [Prep & Landing (2009)](https://www.imdb.com/title/tt1474311/) · 22m · ★ 7.5
+- [Rise of the Guardians (2012)](https://www.imdb.com/title/tt1446192/) · 1h 37m · ★ 7.2
+- [The Snowman and the Snowdog (2012)](https://www.imdb.com/title/tt2560206/) · 24m · ★ 7.2
+- [Nativity 3: Dude, Where's My Donkey? (2014)](https://www.imdb.com/title/tt3558642/) · 1h 49m · ★ 3.7
+- [The Star (2017)](https://www.imdb.com/title/tt4587656/) · 1h 26m · ★ 6.3
+- [Noelle (2019)](https://www.imdb.com/title/tt5097410/) · 1h 40m · ★ 6.3
+- [Jingle Jangle: A Christmas Journey (2020)](https://www.imdb.com/title/tt7736496/) · 2h 2m · ★ 6.4
+- [The Christmas Chronicles 2 (2020)](https://www.imdb.com/title/tt11057644/) · 1h 52m · ★ 6.0
+- [That Christmas (2024)](https://www.imdb.com/title/tt14855468/) · 1h 31m · ★ 6.8
+- [Christmas with the Kranks (2004)](https://www.imdb.com/title/tt0388419/) · 1h 39m · ★ 5.6
+
+### Adults / no kids
+
+- [Die Hard 2 (1990)](https://www.imdb.com/title/tt0099423/) · 2h 4m · ★ 7.2
+- [Batman Returns (1992)](https://www.imdb.com/title/tt0103776/) · 2h 6m · ★ 7.1
+- [Home for the Holidays (1995)](https://www.imdb.com/title/tt0113321/) · 1h 43m · ★ 6.6
+- [The Long Kiss Goodnight (1996)](https://www.imdb.com/title/tt0116908/) · 2h 1m · ★ 6.8
+- [Bridget Jones's Diary (2001)](https://www.imdb.com/title/tt0243155/) · 1h 37m · ★ 6.8
+- [Eight Crazy Nights (2002)](https://www.imdb.com/title/tt0271263/) · 1h 16m · ★ 5.3
+- [The Hebrew Hammer (2003)](https://www.imdb.com/title/tt0317640/) · 1h 25m · ★ 6.1
+- [Kiss Kiss Bang Bang (2005)](https://www.imdb.com/title/tt0373469/) · 1h 43m · ★ 7.4
+- [The Ice Harvest (2005)](https://www.imdb.com/title/tt0400525/) · 1h 32m · ★ 6.2
+- [Santa's Slay (2005)](https://www.imdb.com/title/tt0393685/) · 1h 18m · ★ 5.4
+- [In Bruges (2008)](https://www.imdb.com/title/tt0780536/) · 1h 47m · ★ 7.9
+- [Four Christmases (2008)](https://www.imdb.com/title/tt0369436/) · 1h 28m · ★ 5.8
+- [Iron Man 3 (2013)](https://www.imdb.com/title/tt1300854/) · 2h 10m · ★ 7.1
+- [Krampus (2015)](https://www.imdb.com/title/tt3850590/) · 1h 38m · ★ 6.2
+- [Carol (2015)](https://www.imdb.com/title/tt2402927/) · 1h 58m · ★ 7.3
+- [Tangerine (2015)](https://www.imdb.com/title/tt3824458/) · 1h 28m · ★ 7.1
+- [Happiest Season (2020)](https://www.imdb.com/title/tt8522006/) · 1h 42m · ★ 6.6
+
 
 Again, what would you recommend, and why?
