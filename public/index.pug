@@ -81,27 +81,37 @@ section.list-col
           | &nbsp;- my game
       if site_version == "1"
         div#currently
-            #currentlyReading
-              h3 Reading
-              .book
-                div.cover
-                  img(width="64" src=`${book.cover}`)
-                p
-                  span.title= book.title
-                  span.by By #{book.author}
+            if book && book.cover
+              #currentlyReading
+                h3 Reading
+                .book
+                  div.cover
+                    img(width="64" src=`${book.cover}`)
+                  p
+                    span.title= book.title
+                    span.by By #{book.author}
+            else
+              #currentlyReading
+                h3 Reading
+                p No book currently being read.
 
             #recentlyListening
               script(src="/js/spin.mjs")
 if site_version != "1"
   div#currently
-    #currentlyReading
-      h3 Reading
-      .book
-        div.cover
-          img(width="64" src=`${book.cover}`)
-        p
-          span.title= book.title
-          span.by By #{book.author}
+    if book && book.cover
+      #currentlyReading
+        h3 Reading
+        .book
+          div.cover
+            img(width="64" src=`${book.cover}`)
+          p
+            span.title= book.title
+            span.by By #{book.author}
+    else
+      #currentlyReading
+        h3 Reading
+        p No book currently being read.
 
     #recentlyListening
       script(src="/js/spin.mjs")

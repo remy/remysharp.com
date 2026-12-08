@@ -3,14 +3,13 @@ layout: public
 is: books
 title: 'Books I Read 📖'
 ---
-
 .post
   h1.title Books
   div.post-content
     :markdown
       These are the books I'm currently reading, and have read with my reviews here, and syndicated to [RSS](/books.xml), [Storygraph](https://app.thestorygraph.com/profile/remysharp), [Hardcover](https://hardcover.app/@remysharp) and [Goodreads](https://www.goodreads.com/remysharp).
 
-  if _currently.length
+  if _currently.length > 0
     .post-content.currently-reading
       h2 Currently
       each book in _currently
