@@ -1,1 +1,13 @@
-[]
+[
+  {
+    "id": "book-o-442",
+    "slug": "small-things-like-these",
+    "title": "Small Things Like These",
+    "author": "Claire Keegan",
+    "cover": "/images/books/book-o-442.avif",
+    "pages": 116,
+    "started": "2026-12-08T00:00:00.000Z",
+    "published": 2021,
+    "progress": 64
+  }
+]
