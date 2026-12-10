@@ -55,7 +55,7 @@ The fight we have against Big Tech, billionaires, the corrupt, we may not win in
 
 Directly following Cennydd's talk was Lena on "R&D of the modern human". She started in a similar place that Cennydd had left us. Using the many examples of how technology has reduced and removed friction from our daily lives. Infinite scroll instead of having to click for more. Auto play. Push notifications. Constantly on interactive screens. More and more friction removed all the time to make it easier to keep us attached to "their" services.
 
-Lena talked about growing up being told the inevitably of her life. A theme we've seen a lot in technology. AI is an inevitably that we can't change. It's here to save the world, or destroy it, and X company is the inevitable saviour.
+Lena talked about growing up being told the inevitability of her life. A theme we've seen a lot in technology. AI is an inevitability that we can't change. It's here to save the world, or destroy it, and X company is the inevitable saviour.
 
 Our futures are not written. The AI sales message is based on the unproven idea that it'll be all the things billionaires are promising.
 
