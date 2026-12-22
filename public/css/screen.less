@@ -1322,6 +1322,11 @@ details.aside {
 .metadata.elsewhere {
   display: flex;
   gap: 8px;
+  flex-direction: column;
+
+  @media (min-width: 480px) {
+    flex-direction: row;
+  }
 }
 
 .bio {

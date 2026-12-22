@@ -201,14 +201,14 @@ In 2024 we actively decided to bring back films from previous viewing years wher
 ## 2026
 
 * [White Christmas (1954)](https://www.imdb.com/title/tt0047673/ "White Christmas (1954) - IMDb")
-* [Muppets Christmas Carol (1992)](https://www.imdb.com/title/tt0104940/ "The Muppet Christmas Carol (1992) - IMDb")\*
+* [Home Alone (1990)](https://www.imdb.com/title/tt0099785/ "Home Alone (1990) - IMDb")
+* [Muppets Christmas Carol (1992)](https://www.imdb.com/title/tt0104940/ "The Muppet Christmas Carol (1992) - IMDb")
+* [Tokyo Godfathers (2003)](https://www.imdb.com/title/tt0388473/)
 * [The Man with the Bag (2026)](https://www.imdb.com/title/tt16995302)
-* [Tinsel Town (2025)](https://www.imdb.com/title/tt31308201/)
-
-I think we're missing a couple more for 2026, so I'll update after the fact.
 
 ## Future Potentials
 
+* [Tinsel Town (2025)](https://www.imdb.com/title/tt31308201/)
 * [El Camino Christmas (2017)](https://www.imdb.com/title/tt3255590/)
 * [Edward Scissorhands (1990)](https://www.imdb.com/title/tt0099487/)
 * [Little Women (1994)](https://www.imdb.com/title/tt0110367/)
@@ -225,6 +225,7 @@ I think we're missing a couple more for 2026, so I'll update after the fact.
 * [Tokyo Godfathers (2003)](https://www.imdb.com/title/tt0388473/)
 * [Holiday Affair (1949)](https://www.imdb.com/title/tt0041473/)
 
+<!--
 ### Family
 
 - [A Christmas Carol / Scrooge (1951)](https://www.imdb.com/title/tt0044008/) · 1h 26m · ★ 8.1
@@ -270,5 +271,6 @@ I think we're missing a couple more for 2026, so I'll update after the fact.
 - [Tangerine (2015)](https://www.imdb.com/title/tt3824458/) · 1h 28m · ★ 7.1
 - [Happiest Season (2020)](https://www.imdb.com/title/tt8522006/) · 1h 42m · ★ 6.6
 
+-->
 
 Again, what would you recommend, and why?
