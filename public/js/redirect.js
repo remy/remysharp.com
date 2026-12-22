@@ -1,5 +1,5 @@
 /* eslint-env browser */
-if (globalThis.fetch) {
+if (globalThis.fetch && false) {
   const root = 'https://unrot.link';
 
   // check if unrot.link is up using the ping service. It'll return a 206 (empty)
