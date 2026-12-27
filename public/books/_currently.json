@@ -1,13 +1,13 @@
 [
   {
-    "id": "book-o-450",
-    "slug": "the-twelve-days-of-murder",
-    "title": "The Twelve Days of Murder",
-    "author": "Andreina Cordani",
-    "cover": "/images/books/book-o-450.avif",
-    "pages": 331,
-    "started": "2026-12-13T00:00:00.000Z",
-    "published": 2023,
-    "progress": 59
+    "id": "book-o-426",
+    "slug": "carls-doomsday-scenario",
+    "title": "Carl's Doomsday Scenario",
+    "author": "Matt Dinniman",
+    "cover": "/images/books/book-o-426.avif",
+    "pages": 371,
+    "started": "2026-12-27T00:00:00.000Z",
+    "published": 2024,
+    "progress": 7
   }
 ]

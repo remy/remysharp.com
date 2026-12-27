@@ -48313,6 +48313,27 @@
       "like-of": "https://remysharp.com/2010/11/29/our-christmas-films-list",
       "wm-property": "like-of",
       "wm-private": false
+    },
+    {
+      "type": "entry",
+      "author": {
+        "type": "card",
+        "name": "Tyler Sticka",
+        "photo": "https://cdn.bsky.app/img/avatar/plain/did:plc:xs4kp6lv77kme3cfthgi5owr/bafkreibk7vgvahxisvzqcxid3ehtbgr4f3jt63htrxeokjizf6vaqcyqfu",
+        "url": "https://bsky.app/profile/tylersticka.com"
+      },
+      "url": "https://bsky.app/profile/remysharp.com/post/3n5av7yv7jc2y#liked_by_did:plc:xs4kp6lv77kme3cfthgi5owr",
+      "published": null,
+      "published_ts": null,
+      "wm-received": "2026-12-22T19:04:25Z",
+      "wm-id": 2067882,
+      "wm-source": "https://brid.gy/like/bluesky/did:plc:bgiuklsedj6jytu5w5stv7cn/at%253A%252F%252Fdid%253Aplc%253Abgiuklsedj6jytu5w5stv7cn%252Fapp.bsky.feed.post%252F3n5av7yv7jc2y/did%253Aplc%253Axs4kp6lv77kme3cfthgi5owr",
+      "wm-target": "https://remysharp.com/2010/11/29/our-christmas-films-list",
+      "wm-protocol": "webmention",
+      "wm-fragment": "2026",
+      "like-of": "https://remysharp.com/2010/11/29/our-christmas-films-list",
+      "wm-property": "like-of",
+      "wm-private": false
     }
   ],
   "unrot-that-link": [

@@ -202,12 +202,12 @@ In 2024 we actively decided to bring back films from previous viewing years wher
 
 * [White Christmas (1954)](https://www.imdb.com/title/tt0047673/ "White Christmas (1954) - IMDb")
 * [Home Alone (1990)](https://www.imdb.com/title/tt0099785/ "Home Alone (1990) - IMDb")
-* [Muppets Christmas Carol (1992)](https://www.imdb.com/title/tt0104940/ "The Muppet Christmas Carol (1992) - IMDb")
-* [Tokyo Godfathers (2003)](https://www.imdb.com/title/tt0388473/)
+* [Mixed Nuts (1984)](https://www.imdb.com/title/tt0110538/)
 * [The Man with the Bag (2026)](https://www.imdb.com/title/tt16995302)
 
 ## Future Potentials
 
+* [That Christmas (2024)](https://www.imdb.com/title/tt14855468/)
 * [Tinsel Town (2025)](https://www.imdb.com/title/tt31308201/)
 * [El Camino Christmas (2017)](https://www.imdb.com/title/tt3255590/)
 * [Edward Scissorhands (1990)](https://www.imdb.com/title/tt0099487/)
